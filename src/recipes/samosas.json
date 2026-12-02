@@ -1,0 +1,56 @@
+{
+  "title": "Samosas",
+  "description": "Knusprige indische Teigtaschen mit Kartoffel-Erbsli-Füllung und warmen Gewürzen. Feine Begleitung für den Apéro.",
+  "source": {
+    "url": "https://fooby.ch/de/rezepte/16767/samosas",
+    "name": "Fooby"
+  },
+  "servings": 12,
+  "servingsLabel": "Stück",
+  "tags": ["Vegetarisch", "Indisch", "Apéro", "Fingerfood"],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 300, "unit": "g", "name": "Weissmehl" },
+        { "amount": 1.75, "unit": "TL", "name": "Salz" },
+        { "amount": 1.5, "unit": "dl", "name": "Wasser" },
+        { "amount": 2, "unit": "EL", "name": "Erdnussöl" },
+        { "amount": 1, "name": "Zwiebel" },
+        { "amount": 1, "name": "Knoblauchzehe" },
+        { "amount": 2, "name": "rote Chilis" },
+        { "amount": 1, "unit": "EL", "name": "Garam Masala" },
+        { "amount": 1, "unit": "TL", "name": "gemahlene Koriandersamen" },
+        { "amount": 1, "unit": "TL", "name": "Kreuzkümmelpulver" },
+        { "amount": 0.5, "unit": "TL", "name": "Kurkuma" },
+        { "amount": 300, "unit": "g", "name": "festkochende Kartoffeln" },
+        { "amount": 1.5, "unit": "EL", "name": "Wasser" },
+        { "amount": 1, "unit": "TL", "name": "Zitronensaft" },
+        { "amount": 100, "unit": "g", "name": "tiefgekühlte Erbsli" },
+        { "amount": 3, "unit": "EL", "name": "Koriander" },
+        { "name": "Wasser" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "items": [
+        "Mehl und Salz in einer Schüssel mischen.",
+        "Wasser und Öl beigeben und zu einem weichen, glatten Teig kneten.",
+        "Den Teig zugedeckt bei Raumtemperatur ca. 30 Min. ruhen lassen.",
+        "Öl in einer Pfanne erwärmen.",
+        "Zwiebel und alle Zutaten bis und mit Kurkuma andämpfen.",
+        "Kartoffeln beigeben und kurz mitdämpfen.",
+        "Wasser, Zitronensaft und Salz beigeben, zugedeckt ca. 10 Min. weich köcheln.",
+        "Die Kartoffeln mit einer Gabel zerdrücken, Erbsen und Koriander daruntermischen.",
+        "Den Teig in 6 Stücke teilen, zu Kugeln formen und etwas flach drücken.",
+        "Die Kugeln auf wenig Mehl rund auswallen (je ca. 17 cm Ø).",
+        "Die Rondellen halbieren und die Schnittkanten mit wenig Wasser bestreichen.",
+        "Je einen Teig-Halbkreis zu einer Tüte falten und die Kanten gut zusammendrücken.",
+        "Die Füllung bis ca. 1 cm unter den Rand einfüllen, die Teigränder mit Wasser bestreichen und gut zusammendrücken.",
+        "Die restlichen Samosas gleich formen und füllen und auf ein mit Backpapier belegtes Blech legen.",
+        "Ca. 20 Min. in der Mitte des auf 220 °C vorgeheizten Ofens backen."
+      ]
+    }
+  ],
+  "added": "2026-12-02"
+}
