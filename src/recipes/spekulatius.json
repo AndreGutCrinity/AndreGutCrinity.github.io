@@ -1,0 +1,57 @@
+{
+  "title": "Spekulatius",
+  "description": "Knusprige Weihnachtskekse mit Zimt, Kardamom und Nelken, die sich mit Ausstechern, Walze oder Model formen lassen.",
+  "source": {
+    "url": "https://www.lecker.de/spekulatius-rezept-fuer-das-weihnachtsgebaeck-69352.html",
+    "name": "LECKER"
+  },
+  "servings": 40,
+  "servingsLabel": "Stück",
+  "tags": ["Backen", "Weihnachten", "Plätzchen", "Gebäck"],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 150, "unit": "g", "name": "Butter" },
+        { "amount": 125, "unit": "g", "name": "brauner Zucker" },
+        { "amount": 1, "name": "Ei", "note": "Gr. M" },
+        { "amount": 1, "unit": "TL", "name": "Zimt" },
+        { "amount": 1, "unit": "Prise", "name": "Gewürznelken", "note": "gemahlen" },
+        { "amount": 1, "unit": "Prise", "name": "Kardamom", "note": "gemahlen" },
+        { "amount": 1, "unit": "TL", "name": "Zitronenschale", "note": "gerieben" },
+        { "amount": 60, "unit": "g", "name": "Mandeln", "note": "gemahlen" },
+        { "amount": 300, "unit": "g", "name": "Mehl" },
+        { "amount": 1, "unit": "TL", "name": "Backpulver" },
+        { "amount": 1, "unit": "Prise", "name": "Salz" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig",
+      "items": [
+        "Butter, Zucker und Ei mindestens 10 Minuten mit dem Handmixer schaumig schlagen.",
+        "Gewürze, Zitronenschale und gemahlene Mandeln unterrühren.",
+        "Mehl, Backpulver und Salz mischen und unterrühren.",
+        "Teig zu einer Kugel formen, in Folie wickeln und ca. 1 Stunde kalt stellen."
+      ]
+    },
+    {
+      "title": "Formen",
+      "items": [
+        "Teig auf bemehlter Arbeitsfläche ca. 4 mm dünn ausrollen.",
+        "Mit Ausstechern Motive ausstechen. Reste wieder verkneten und neu ausrollen, bis der Teig verbraucht ist.",
+        "Alternativ mit der Spekulatiuswalze Motive über den Teig rollen und mit einem Messer abtrennen. Reste ebenfalls wieder verkneten und neu ausrollen.",
+        "Alternativ Teigkugeln in bemehlte Spekulatiusformen (Model) drücken, Überstand mit einem scharfen Messer oder dünnem Draht abschneiden und die Figuren vorsichtig, aber kräftig aus dem Model schlagen.",
+        "Spekulatius auf mit Backpapier belegte Bleche legen und ca. 2 Stunden kalt stellen."
+      ]
+    },
+    {
+      "title": "Backen",
+      "items": [
+        "Bleche nacheinander im vorgeheizten Ofen bei 200 °C Ober-/Unterhitze (175 °C Umluft) 10-12 Minuten backen.",
+        "Auf einem Kuchengitter auskühlen lassen."
+      ]
+    }
+  ],
+  "added": "2026-12-06"
+}
