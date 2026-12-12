@@ -1,0 +1,45 @@
+{
+  "title": "Vanillekipferl",
+  "description": "Österreichisches Weihnachtsgebäck aus Mehl, Mandeln und Butter, zart mürbe und dick mit Vanille-Puderzucker bestäubt.",
+  "source": {
+    "url": "https://migusto.migros.ch/de/rezepte/vanillekipferl/3510654",
+    "name": "Migusto"
+  },
+  "servings": 36,
+  "servingsLabel": "Stück",
+  "tags": ["Backen", "Weihnachten", "Plätzchen", "Vegetarisch"],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 275, "unit": "g", "name": "Mehl" },
+        { "amount": 3, "unit": "Beutel", "name": "Vanillezucker", "note": "à 10 g" },
+        { "amount": 75, "unit": "g", "name": "Puderzucker" },
+        { "amount": 100, "unit": "g", "name": "Mandeln", "note": "gemahlen, geschält" },
+        { "amount": 2, "name": "Vanilleschoten", "note": "oder 1 TL Vanillepaste" },
+        { "amount": 200, "unit": "g", "name": "Butter", "note": "kalt" },
+        { "amount": 2, "name": "Eigelb" },
+        { "amount": 50, "unit": "g", "name": "Puderzucker" },
+        { "amount": 1, "unit": "Beutel", "name": "Vanillezucker", "note": "à 10 g" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "items": [
+        "Mehl, Vanillezucker, Puderzucker und Mandeln in einer Schüssel mischen. Die Vanilleschoten längs aufschneiden und das Mark herauskratzen. Die Butter in Stücke schneiden.",
+        "Vanillemark, Butter und Eigelb zur Mehlmischung geben und zwischen kalten Händen krümelig verreiben. Zu einem Teig zusammenfügen und zu zwei Rollen à 4 cm Durchmesser formen. In Klarsichtfolie wickeln und ca. 30 Minuten kühl stellen.",
+        "Eine Teigrolle aus dem Kühlschrank nehmen und in ca. 1 cm dicke Scheiben schneiden. Jede Scheibe zuerst zur Kugel, dann zu einer ca. 7 cm langen Rolle formen, die an den Enden spitz zuläuft. Zu Kipferln biegen und vorsichtig auf zwei mit Backpapier belegte Bleche legen. Kühl stellen. Den restlichen Teig gleich verarbeiten."
+      ]
+    },
+    {
+      "title": "Backen",
+      "items": [
+        "Den Backofen auf 160 °C Umluft vorheizen. Die Kipferln ca. 12 Minuten backen.",
+        "Puderzucker mit Vanillezucker mischen.",
+        "Die Kipferln noch warm reichlich in der Vanille-Puderzucker-Mischung wenden oder damit bestäuben. Auskühlen lassen."
+      ]
+    }
+  ],
+  "notes": ["Statt Vanilleschoten kann 1 TL Vanillepaste verwendet werden."],
+  "added": "2026-12-12"
+}
