@@ -11,7 +11,7 @@
     {
       "title": "Zum Schichten",
       "items": [
-        { "name": "Biskuits", "note": "fertig gekauft" }
+        { "amount": 1, "unit": "Pck", "name": "Biskuits", "note": "fertig gekauft" }
       ]
     },
     {
