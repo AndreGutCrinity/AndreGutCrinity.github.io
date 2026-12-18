@@ -45,7 +45,7 @@ words, keeping every quantity, temperature and time from the original.
 ## Format
 
 The schema with comments is [`src/lib/schema.js`](src/lib/schema.js), and
-[`src/recipes/tiramisu.json`](src/recipes/tiramisu.json) is a complete
+[`src/recipes/veganes-tiramisu.json`](src/recipes/veganes-tiramisu.json) is a complete
 example. There are no cooking times: the site doesn't show them, and a `time`
 field fails validation. Times inside the steps ("ca. 20 Minuten köcheln") stay.
 In short:
