@@ -1,9 +1,9 @@
 {
-  "title": "Hackbraten mit Cornichons",
-  "description": "Saftiger Hackbraten aus der Auflaufform, mit glasig gedünsteten Zwiebeln, Petersilie und Cornichons, zwischendurch immer wieder mit Butter bepinselt.",
+  "title": "Hackbraten im Blätterteig mit Cornichons",
+  "description": "Saftiger Hackbraten im knusprigen Blätterteig, mit glasig gedünsteten Zwiebeln, Petersilie und Cornichons, zwischendurch immer wieder mit Butter bepinselt.",
   "servings": 2,
   "servingsLabel": "Personen",
-  "tags": ["Ofen", "Hackbraten", "Cornichons", "Herzhaft"],
+  "tags": ["Ofen", "Hackbraten", "Blätterteig", "Cornichons", "Herzhaft"],
   "ingredients": [
     {
       "items": [
@@ -11,7 +11,8 @@
         { "name": "Cornichons", "note": "klein geschnitten" },
         { "amount": 1, "name": "Zwiebel" },
         { "name": "Petersilie", "note": "frisch" },
-        { "amount": 15, "unit": "g", "name": "vegane Butter" }
+        { "amount": 15, "unit": "g", "name": "vegane Butter" },
+        { "amount": 1, "unit": "Pack", "name": "Blätterteig" }
       ]
     },
     {
@@ -31,7 +32,8 @@
         "Easy To Mix Hack nach Anleitung mixen und kühlen.",
         "Zwiebel glasig anschwitzen und die Petersilie kurz unterrühren. Die Mischung sowie die klein geschnittenen Cornichons zum Hack-Mix geben und verrühren.",
         "Die Mischung zu einem Laib formen.",
-        "Eine Auflaufform einfetten, den Hackbraten hineingeben und mit etwas geschmolzener Butter bepinseln."
+        "Den Blätterteig ausrollen, den Hacklaib daraufsetzen und im Teig einwickeln. Die Ränder gut andrücken.",
+        "Den Hackbraten auf ein mit Backpapier belegtes Blech legen und mit etwas geschmolzener Butter bepinseln."
       ]
     },
     {
@@ -41,5 +43,6 @@
       ]
     }
   ],
-  "added": "2026-12-26"
+  "added": "2026-12-26",
+  "updated": "2026-12-26"
 }
