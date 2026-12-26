@@ -1,0 +1,45 @@
+{
+  "title": "Hackbraten mit Cornichons",
+  "description": "Saftiger Hackbraten aus der Auflaufform, mit glasig gedünsteten Zwiebeln, Petersilie und Cornichons, zwischendurch immer wieder mit Butter bepinselt.",
+  "servings": 2,
+  "servingsLabel": "Personen",
+  "tags": ["Ofen", "Hackbraten", "Cornichons", "Herzhaft"],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 1, "unit": "Pack", "name": "Easy To Mix Hack" },
+        { "name": "Cornichons", "note": "klein geschnitten" },
+        { "amount": 1, "name": "Zwiebel" },
+        { "name": "Petersilie", "note": "frisch" },
+        { "amount": 15, "unit": "g", "name": "vegane Butter" }
+      ]
+    },
+    {
+      "title": "Gewürze",
+      "items": [
+        { "name": "Salz" },
+        { "name": "Pfeffer" },
+        { "name": "Paprikapulver" },
+        { "name": "Knoblauchpulver" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Vorbereiten",
+      "items": [
+        "Easy To Mix Hack nach Anleitung mixen und kühlen.",
+        "Zwiebel glasig anschwitzen und die Petersilie kurz unterrühren. Die Mischung sowie die klein geschnittenen Cornichons zum Hack-Mix geben und verrühren.",
+        "Die Mischung zu einem Laib formen.",
+        "Eine Auflaufform einfetten, den Hackbraten hineingeben und mit etwas geschmolzener Butter bepinseln."
+      ]
+    },
+    {
+      "title": "Backen",
+      "items": [
+        "Den Hackbraten 35 Minuten im Ofen bei 200 °C Ober-/Unterhitze backen und alle 10 Minuten erneut mit Butter bepinseln."
+      ]
+    }
+  ],
+  "added": "2026-12-26"
+}
