@@ -1,0 +1,52 @@
+{
+  "title": "Orangen-Kardamom-Plätzchen",
+  "description": "Mürbe Weihnachtsplätzchen mit Orangenschale und schwarzem Kardamom, halb in weisse Kuvertüre getaucht und mit getrockneten Orangenschalen bestreut.",
+  "servings": 30,
+  "servingsLabel": "Stück",
+  "tags": ["Backen", "Weihnachten", "Plätzchen", "Gebäck"],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 250, "unit": "g", "name": "Mehl" },
+        { "amount": 1, "unit": "TL", "name": "Backpulver" },
+        { "amount": 180, "unit": "g", "name": "Zucker" },
+        { "amount": 220, "unit": "g", "name": "Butter" },
+        { "amount": 3, "unit": "TL", "name": "Orangensaft", "note": "frisch" },
+        { "amount": 1, "unit": "TL", "name": "Kardamom", "note": "schwarz, gemahlen" },
+        { "amount": 3, "name": "Orangen", "note": "Abrieb von 3 unbehandelten Orangen" },
+        { "amount": 200, "unit": "g", "name": "weisse Kuvertüre" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig herstellen",
+      "items": [
+        "Mehl, Backpulver, Kardamom und eine Prise Salz in einer Rührschüssel mischen.",
+        "In einer weiteren Schüssel Butter und Zucker mit dem Handmixer oder der Küchenmaschine ca. 4 Minuten cremig rühren.",
+        "Nach und nach 1 EL Orangenschalen-Abrieb, das Ei und den Orangensaft beigeben.",
+        "Die Mehlmischung langsam beigeben und zu einem glatten Teig verrühren.",
+        "Den Teig in Frischhaltefolie wickeln und mindestens 1 Stunde in den Kühlschrank stellen."
+      ]
+    },
+    {
+      "title": "Plätzchen backen",
+      "items": [
+        "Den Backofen auf 180 °C Ober-/Unterhitze vorheizen.",
+        "Den Teig portionsweise auf einer bemehlten Arbeitsfläche mit dem Nudelholz ausrollen und mit Ausstechern Plätzchen ausstechen.",
+        "Die Plätzchen nochmals kurz auf dem Backblech kühl stellen, damit sie in Form bleiben.",
+        "Ca. 10 Minuten backen, bis sie leicht braun werden. Plätzchen vollständig auskühlen lassen."
+      ]
+    },
+    {
+      "title": "Plätzchen verzieren",
+      "items": [
+        "Für die Verzierung den restlichen Orangenschalen-Abrieb auf einem mit Backpapier ausgelegten Backblech verteilen und bei 60 °C Umluft ca. 1 Stunde trocknen.",
+        "Getrocknete Orangenschalen aus dem Ofen nehmen und vollständig auskühlen lassen.",
+        "Weisse Kuvertüre im Wasserbad schmelzen.",
+        "Die Plätzchen zur Hälfte in die Kuvertüre tauchen, auf Backpapier oder ein Gitter legen und mit den Orangenschalen bestreuen."
+      ]
+    }
+  ],
+  "added": "2026-12-26"
+}
